@@ -1,0 +1,16 @@
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+
+# .NET / ASP.NET Core
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
